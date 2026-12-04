@@ -9,6 +9,7 @@ import json
 import pathlib
 import re
 
+from allowlist import default_allowlist, load_allowlist, parents
 from source_catalog import default_catalog, load_catalog
 
 
@@ -68,6 +69,7 @@ def sorted_unique_lines(path: pathlib.Path) -> list[str]:
 
 def validate(
     root: pathlib.Path, catalog: pathlib.Path | None = None, legacy: bool = False,
+    allowlist: pathlib.Path | None = None,
 ) -> dict[str, int | str]:
     files = LEGACY_FILES if legacy else FILES
     root = root.resolve()
@@ -112,6 +114,20 @@ def validate(
             fail(f"cosmetic selectors must be sorted and unique: {host}")
         specific_rules += len(selectors)
 
+    # 功能性域名(见 allowlist.txt)一条都不许出现在发布出去的表里 —— 被父域后缀盖住也算没放行。
+    # 编译期已经摘过一遍,这里是发布前的第二道:手工改过、或者用旧管线生成的快照同样过不去。
+    allow = load_allowlist(allowlist)
+    blocked = set(domains) | set(privacy)
+    leaked = sorted(host for host in allow if host in blocked)
+    if leaked:
+        fail(f"allowlisted hosts present in the snapshot: {', '.join(leaked)}")
+    shadowed = sorted(
+        f"{host} <- {parent}" for host in allow for parent in parents(host)
+        if parent in blocked and parent not in allow
+    )
+    if shadowed:
+        fail(f"allowlisted hosts shadowed by a blocked parent: {'; '.join(shadowed)}")
+
     source_meta = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     expected_source_ids = {source.id for source in load_catalog(catalog)}
     if not isinstance(source_meta, dict) or set(source_meta) != expected_source_ids:
@@ -151,11 +167,12 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("snapshot", type=pathlib.Path)
     parser.add_argument("--catalog", type=pathlib.Path, default=default_catalog())
+    parser.add_argument("--allowlist", type=pathlib.Path, default=default_allowlist())
     parser.add_argument("--legacy", action="store_true",
                         help="按 v1 兼容视图(无 privacy_domains.txt 的旧六文件集)校验")
     args = parser.parse_args()
     try:
-        counts = validate(args.snapshot, args.catalog, legacy=args.legacy)
+        counts = validate(args.snapshot, args.catalog, legacy=args.legacy, allowlist=args.allowlist)
     except (OSError, ValueError, json.JSONDecodeError) as error:
         raise SystemExit(str(error)) from error
     print(json.dumps(counts, ensure_ascii=False, sort_keys=True))

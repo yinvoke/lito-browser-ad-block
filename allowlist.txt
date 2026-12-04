@@ -1,0 +1,40 @@
+# Lito 功能性域名放行表 —— 这些域名**永远不会**出现在发布的拦截表里。
+#
+# 上游那几份表是按「这个域名有没有广告/跟踪行为」收的,不管「拦掉之后这个网站还能不能用」。
+# 对 DNS 层拦截器那是对的,对浏览器不是:播放器的广告 SDK 拦了视频就永远不开始播,
+# 人机验证拦了登录和下单整条路就断,支付 SDK 拦了钱付不出去 —— 用户看到的不是「干净」,是「坏了」。
+# 这类域名的共同点是**误拦的代价远大于放行的代价**,所以在编译期就摘掉,不靠端上再开例外。
+#
+# 规则:
+#  · 一行一个主机名,**精确匹配**,不含子域。要保护整棵子树就把每个主机名都列出来。
+#    这是故意的:hcaptcha 的 `js./api.` 是功能面,`a./stats./sentry./analytics.` 是纯埋点,
+#    后者该拦就拦 —— 一条后缀规则会把两者一起放掉。
+#  · `#` 起头是注释。每条都要写清楚「拦掉会怎样」,写不出来的条目就不该在这里。
+#  · 编译期还会检查**父域有没有把它盖住**(端上是整域后缀匹配):盖住了就整包构建失败,
+#    因为那种情况下这张表是一句空话,必须由人来处理,而不是默默发一版坏的出去。
+
+# ── 播放器的广告 SDK:它本身不投广告,是播放器等着它初始化 ──────────────────────
+imasdk.googleapis.com          # Google IMA:播放器在 play() 前等 window.google.ima,拿不到就永远不起播
+
+# ── 人机验证:拦掉 = 登录 / 注册 / 下单 / 发帖 整条路走不通 ────────────────────
+recaptcha.net                  # reCAPTCHA 的非 google.com 备用域(墙内站点常用这个)
+www.recaptcha.net
+hcaptcha.com                   # 只放功能面;a./stats./sentry./analytics.hcaptcha.com 是埋点,照拦
+js.hcaptcha.com
+api.hcaptcha.com
+newassets.hcaptcha.com
+challenges.cloudflare.com      # Cloudflare Turnstile / 5 秒盾的挑战页
+static.geetest.com             # 极验:中文站最常见的滑块验证
+api.geetest.com
+gcaptcha4.geetest.com
+captcha-delivery.com           # DataDome
+client-api.arkoselabs.com      # Arkose / FunCaptcha
+
+# ── 支付:拦掉 = 钱付不出去,而且多半停在一个没有任何提示的空白框里 ──────────────
+js.stripe.com
+api.stripe.com
+checkout.stripe.com
+m.stripe.network               # Stripe 的风控探针,少了它 3DS 验证会被判定失败
+www.paypal.com
+www.paypalobjects.com
+checkoutshopper-live.adyen.com
