@@ -176,7 +176,6 @@
 #rip[href*=".taobao.com"]
 #sc-superman-ad
 #side_promo.bc_dp
-#sitefocus.focus
 #snActive-wrap
 #sponsorAdDiv2
 #syad.visible-xs
@@ -208,12 +207,8 @@
 #xqad1
 #xqad2
 #xqad3
-.Flagrow-Ads-under-header
 .MacPlayer > #play-pause
-.RMss1
-.Text-Advertising
 .TqAdShow
-.Zi_ad_a_H
 .Zi_ad_a_SB
 ._300x250.item
 ._cggp
@@ -223,7 +218,6 @@
 .a_2mu
 .a_cn
 .a_fl
-.a_fr
 .a_oscar1
 .a_pb
 .a_sxc
@@ -231,10 +225,8 @@
 .a_sxmu
 .a_sxp
 .a_sxpb
-.a_xsfl
 .aab-post
 .acg-adv-show
-.ad-above-footer
 .ad-below-adjacent-post
 .ad-below-header-menu
 .ad-below-post-title
@@ -327,7 +319,6 @@
 .below_ads
 .bhgg
 .bjxhf
-.bl > .gg
 .bm.a_c
 .bn728-100
 .bn728-93
@@ -367,7 +358,6 @@
 .content_ad_300
 .corner-gg
 .coupletad
-.ctm_ad
 .cui-pt-item[data-qhb]
 .d_banner_inner
 .dabc > .ng-star-inserted
@@ -384,7 +374,6 @@
 .f-sign-cont[data-dysign-adid]
 .fed-part-case > .ads-img
 .feed-item[data-ad]
-.ff-ads
 .float-adv-left-bottom
 .float-adv-left-top
 .float-adv-right-bottom
@@ -398,7 +387,6 @@
 .ftad-ct
 .full.banners12
 .getads
-.gg-box
 .gg-one
 .gg1000
 .gg430
@@ -433,7 +421,6 @@
 .hg-ssp-slot
 .hidden-text + .ad-container
 .his-sign-cont[data-dysign-adid]
-.hlol_ad
 .home-qf > div[class*="img-ad"]
 .home-qf > div[class*="img-qf"]
 .homepage > .wp-none1
@@ -520,7 +507,6 @@
 .pause-ad
 .pc-ads
 .pccb > .ng-star-inserted
-.pcd_ad
 .pg-body > div[class^="gg_"]
 .pggb > .ng-star-inserted
 .pggc > .ng-star-inserted
@@ -530,7 +516,6 @@
 .player-box > .rm-two > a[target="_blank"]
 .player-box-main > .rm-one > a[start-time]
 .player-info > .recommend-two.recommend-list
-.player-news > .news-list
 .player-rm > a[href*="/ad.html?url="]
 .player-rm-float
 .player-rma > a[target="_blank"]
@@ -590,7 +575,6 @@
 .ttgg
 .twavt-ads
 .txp_ad[data-role="txpad-interact-pause"]
-.txp_ad_center
 .uk-width-1-1.adbox
 .vg-overlay-pause
 .video-ad-item
@@ -672,7 +656,6 @@ a[href*="/33hth.cn"]
 a[href*="/445.ee/"]
 a[href*="/?INTR="]
 a[href*="/?Intr="]
-a[href*="/?aff="][target="_blank"]
 a[href*="/?intr="]
 a[href*="/Register?a="]
 a[href*="/ads/adscenter."]
