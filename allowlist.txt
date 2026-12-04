@@ -38,3 +38,15 @@ m.stripe.network               # Stripe 的风控探针,少了它 3DS 验证会�
 www.paypal.com
 www.paypalobjects.com
 checkoutshopper-live.adyen.com
+
+# 国内公共前端 CDN:大量站点从这里引 bootstrap / font-awesome 的样式表,拦掉整页裸奔。
+# 上游因 2024 年 polyfill.io 供应链事件(同一持有方)拉黑;放行是在「样式可用」和「信任现持有方」之间选了前者。
+# 父域一并列出:端上整域后缀匹配,只放 cdn. 会被父域盖住。
+bootcdn.net
+cdn.bootcdn.net
+bootcss.com
+cdn.bootcss.com
+staticfile.org
+cdn.staticfile.org
+staticfile.net
+cdn.staticfile.net
