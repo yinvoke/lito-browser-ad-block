@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "202612041002",
-  "generated_at": "2026-12-04T10:02:22.328117Z",
+  "version": "202612050148",
+  "generated_at": "2026-12-05T01:48:29.318984Z",
   "repository": "yinvoke/lito-browser-ad-block",
-  "commit": "de86995857d39573eb0b8860f2c766e129fca08f",
-  "workflow_run": "https://github.com/yinvoke/lito-browser-ad-block/actions/runs/47312089489",
+  "commit": "896dff814f696534ea9cb982b5f00d1d323e60a1",
+  "workflow_run": "https://github.com/yinvoke/lito-browser-ad-block/actions/runs/47463670551",
   "counts": {
-    "domains_before_parent_prune": 478841,
-    "domains": 459859,
-    "privacy_domains_before_parent_prune": 43579,
-    "privacy_domains": 43577,
+    "domains_before_parent_prune": 472609,
+    "domains": 453712,
+    "privacy_domains_before_parent_prune": 43583,
+    "privacy_domains": 43581,
     "allowlisted_removed": 5,
     "allowlisted_removed_privacy": 0,
     "network_exceptions": 344,
@@ -21,34 +21,34 @@
   },
   "sources": {
     "adguard_cn": {
-      "updated_at": "2026-12-04T08:11:19Z",
-      "bytes": 718317,
-      "sha256": "7c1d496ce4f1d66e4877c645e4524c45549621e0f1048d1e13c84e353059001a"
+      "updated_at": "2026-12-05T00:18:21Z",
+      "bytes": 718407,
+      "sha256": "d7a7ff2aa65c11b6284a2bd23cf9c3eba06bfb43e22622ac0f366b628ad53985"
     },
     "adguard_dns": {
-      "updated_at": "2026-12-04T08:12:50.993000Z",
-      "bytes": 4881452,
-      "sha256": "005f4f599e4808f470144381154fdac70b27c7d6518df88746f044b6c2d115e5"
+      "updated_at": "2026-12-05T00:23:55.595000Z",
+      "bytes": 4886548,
+      "sha256": "afc1644be7fde58140e4780e9aa8dce10077f6b24d07f7ed26aff19706d77d5c"
     },
     "antiad": {
-      "updated_at": "2026-12-02T15:12:04Z",
-      "bytes": 2092281,
-      "sha256": "5448695ea26ab6feef36a9609d82192bfb3f340d8acad96bbdfb47d153d1afb3"
+      "updated_at": "2026-12-05T01:08:21Z",
+      "bytes": 2104625,
+      "sha256": "d8271267916e4729b106341d3b8d328d3e7cb8917528681b4ca986612b9ca878"
     },
     "easyprivacy": {
-      "updated_at": "2026-12-04T09:51:00Z",
-      "bytes": 1526616,
-      "sha256": "52f108d412e158ea7bf6605f2e9b600a592002dd85f77169da152fb620cdb9f8"
+      "updated_at": "2026-12-05T01:41:00Z",
+      "bytes": 1526802,
+      "sha256": "fe3029f9f07968f78d1e925aa59f87bda951f80d99c1e7b811d2b121789d72ff"
     },
     "hagezi_pro": {
-      "updated_at": "2026-12-04T08:02:00Z",
-      "bytes": 5332765,
-      "sha256": "9bd8a2112256ee62873d83542950970c6334358a6ad010c972f60d03ea6b2977"
+      "updated_at": "2026-12-04T22:41:00Z",
+      "bytes": 5326797,
+      "sha256": "6e03d082c1db26b7bbecb3b41b30f9158ed4cad5e53c35bb0c444b34edc73135"
     },
     "hagezi_tif": {
-      "updated_at": "2026-12-04T07:56:00Z",
-      "bytes": 3138054,
-      "sha256": "1d7c9dbe1913ec26f57fcd3555a95f3b06ea033135841df5c72174216081f87a"
+      "updated_at": "2026-12-04T22:35:00Z",
+      "bytes": 2880608,
+      "sha256": "1de2378e0d8900b3cb44a35483f43a3a3d916993602716b5cfd9338eb33545b7"
     }
   }
 }
