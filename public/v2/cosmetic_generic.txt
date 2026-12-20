@@ -9,7 +9,7 @@
 #ZAML
 #Zi_ad_a_H
 #\31 280_adv
-#__nuxt img[decoding="async"][loading="eager"][src^="data"]
+#__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 #aafoot.top_box
 #aafoot[class^="top_box"]
 #aaheadtop
