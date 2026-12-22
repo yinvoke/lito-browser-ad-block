@@ -5679,6 +5679,7 @@ analytics.tsoftapps.com
 analytics.tufos.com.br
 analytics.turnertv.com
 analytics.tver.jp
+analytics.twitter.com
 analytics.ubs.com
 analytics.uhhospitals.org
 analytics.underarmour.com
@@ -7108,7 +7109,9 @@ australiarevival.com
 auth.carte-gr.total.fr
 authentic3d.actonservice.com
 authsmtp.happ.social
+autoanew.com
 autoappearancetraining.com
+autoeffort.com
 autoimmunity.thermo.com
 autoimmunity.thermofisher.com
 automate.gixxy.com
@@ -7120,6 +7123,7 @@ automationtest.pemco.com
 automotive-business.vodafone.com
 automotive.autodeskcommunications.com
 automotive.balluff.com
+autoowns.com
 autovista-fi.autovistagroup.com
 autovista-fr.autovistagroup.com
 autovista-se.autovistagroup.com
@@ -9380,6 +9384,7 @@ community.axiscapital.com
 community.chpw.org
 community.fusesource.com
 community.keeperz.app
+commzen.com
 compare.easyviaggio.com
 compare.easyviajar.com
 comparereaction.com
@@ -13921,6 +13926,7 @@ fkupm8697t19.eyevolution.de
 fkwc.sfr.fr
 fkxlsc.fenix-store.com
 fl5dpe.oui.sncf
+flagsflyforever.com
 flakyfeast.com
 flameuncle.com
 flashplayerfeedback.adobe.com
@@ -23820,6 +23826,7 @@ metrics.travelodge.com
 metrics.trendmicro.co.jp
 metrics.trendmicro.com
 metrics.trendyol.com
+metrics.tresorit.com
 metrics.trovix.com
 metrics.trucker.com
 metrics.tryg.dk
